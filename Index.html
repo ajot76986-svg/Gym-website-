@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iron Pulse Gym | Fitness & Training</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #0f1115; color: #f3f4f6; line-height: 1.5; }
+    a { text-decoration: none; }
+
+    /* Header & Hero */
+    header { background: #161920; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #262b36; position: sticky; top: 0; z-index: 10; }
+    .logo { font-size: 1.25rem; font-weight: 800; color: #f97316; letter-spacing: 0.5px; }
+    .call-btn { background: #262b36; color: #fff; padding: 8px 14px; border-radius: 6px; font-size: 0.875rem; font-weight: 600; }
+
+    .hero { padding: 48px 20px; text-align: center; background: linear-gradient(180deg, #161920 0%, #0f1115 100%); }
+    .hero h1 { font-size: 2rem; font-weight: 800; margin-bottom: 12px; line-height: 1.2; }
+    .hero p { color: #9ca3af; max-width: 480px; margin: 0 auto 24px; font-size: 1rem; }
+    .wa-btn { display: inline-block; background: #22c55e; color: #052e16; font-weight: 700; padding: 14px 24px; border-radius: 8px; font-size: 1rem; }
+
+    /* Sections */
+    .container { max-width: 720px; margin: 0 auto; padding: 28px 20px; }
+    h2 { font-size: 1.35rem; margin-bottom: 16px; color: #fff; border-left: 4px solid #f97316; padding-left: 10px; }
+
+    /* Info Cards */
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card { background: #161920; border: 1px solid #262b36; border-radius: 10px; padding: 18px; }
+    .card h3 { font-size: 1.1rem; color: #f97316; margin-bottom: 6px; }
+    .card p { color: #d1d5db; font-size: 0.95rem; }
+    .price { font-size: 1.5rem; font-weight: 800; color: #fff; margin: 8px 0; }
+
+    /* Timings & Location */
+    .info-box { background: #161920; border: 1px solid #262b36; border-radius: 10px; padding: 18px; }
+    .info-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #262b36; font-size: 0.95rem; }
+    .info-row:last-child { border-bottom: none; }
+
+    footer { text-align: center; padding: 24px 20px; color: #6b7280; font-size: 0.85rem; border-top: 1px solid #262b36; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header>
+    <div class="logo">[Hemu Fitness GYM]</div>
+    <a href="tel:+919779522343" class="call-btn">Call Now</a>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Transform Your Fitness at [Gym Name]</h1>
+    <p>Modern equipment, certified trainers, and flexible batches for strength, cardio, and weight loss in [Area/City Name].</p>
+    <a class="wa-btn" href="https://wa.me/+919779522343?text=Hi%20I%20saw%20your%20website%20and%20want%20to%20know%20about%20membership
+" target="_blank">
+      Chat on WhatsApp
+    </a>
+  </section>
+
+  <!-- MEMBERSHIP PLANS -->
+  <section class="container">
+    <h2>Membership Plans</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Monthly Plan</h3>
+        <div class="price">₹1,000 <span style="font-size:0.85rem; font-weight:400; color:#9ca3af;">/ month</span></div>
+        <p>Full access to gym floor, cardio & strength equipment.</p>
+      </div>
+      <div class="card">
+        <h3>Quarterly Plan (Popular)</h3>
+        <div class="price">₹2,500 <span style="font-size:0.85rem; font-weight:400; color:#9ca3af;">/ 3 months</span></div>
+        <p>Includes basic diet guidance & workout chart.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Training</h3>
+        <div class="price">₹4,000 <span style="font-size:0.85rem; font-weight:400; color:#9ca3af;">/ month</span></div>
+        <p>1-on-1 coaching, form correction & custom transformation plan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMINGS & LOCATION -->
+  <section class="container">
+    <h2>Timings & Location</h2>
+    <div class="info-box">
+      <div class="info-row"><span>Morning Batch</span><strong>5:30 AM – 10:30 AM</strong></div>
+      <div class="info-row"><span>Evening Batch</span><strong>4:30 PM – 10:00 PM</strong></div>
+      <div class="info-row"><span>Sunday</span><strong>Closed (or 7 AM – 10 AM)</strong></div>
+      <div class="info-row"><span>Address</span><strong>[Main Market / Road Name, City]</strong></div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 [Hemu Fitness GYM]. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
